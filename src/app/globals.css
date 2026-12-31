@@ -1,0 +1,235 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #101714;
+  color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.game-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.game-header h1 {
+  font-size: 36px;
+  letter-spacing: 6px;
+  color: #d8b76a;
+}
+
+.game-header p {
+  color: #a5aaa6;
+  margin-top: 10px;
+}
+
+.game-table {
+  width: 100%;
+  max-width: 850px;
+  min-height: 430px;
+  background: #173c30;
+  border: 8px solid #352b20;
+  border-radius: 220px;
+  padding: 45px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 20px 50px #0008;
+}
+
+.dealer-area,
+.player-area {
+  text-align: center;
+}
+
+.game-table h2 {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #d8b76a;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.playing-card {
+  width: 75px;
+  height: 105px;
+  background: #f5f3ed;
+  color: #171717;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+  font-weight: bold;
+  box-shadow: 0 5px 12px #0005;
+}
+
+.red-card {
+  color: #d33b3b;
+}
+
+.hidden-card {
+  background: #263b55;
+  color: white;
+}
+
+.game-table p {
+  font-size: 13px;
+  color: #d4d8d4;
+}
+
+.table-divider {
+  width: 60%;
+  height: 1px;
+  background: #ffffff30;
+  margin: 25px 0;
+}
+
+.game-controls {
+  width: 100%;
+  max-width: 650px;
+  margin-top: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.bet-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bet-info span {
+  color: #a5aaa6;
+  font-size: 12px;
+}
+
+.bet-info strong {
+  color: #d8b76a;
+  font-size: 22px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.action-buttons button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #d8b76a;
+  color: #171717;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.action-buttons button:hover {
+  background: #ebcb82;
+}
+
+@media (max-width: 600px) {
+  .game-table {
+    border-radius: 40px;
+    padding: 35px 15px;
+  }
+
+  .game-controls {
+    flex-direction: column;
+  }
+
+  .playing-card {
+    width: 60px;
+    height: 85px;
+  }
+
+.playing-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.game-message {
+  margin-top: 25px;
+  color: #d8b76a;
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+}
+
+.bet-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 18px;
+}
+
+.bet-info div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.bet-info span {
+  color: #aab7ae;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.bet-info strong {
+  color: #d7b56d;
+  font-size: 24px;
+}
+
+.bet-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.bet-buttons button {
+  padding: 11px 20px;
+  border: 1px solid #c6a15b;
+  border-radius: 8px;
+  background: transparent;
+  color: #d7b56d;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.bet-buttons button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.action-buttons button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+}
